@@ -3,7 +3,7 @@ import { startServer } from "./server.ts";
 import { resolveLudusaviBinary } from "./ludusavi/cli.ts";
 import { locateEngine } from "./bvckup/jobs.ts";
 
-const HELP = `Game save coverage
+const HELP = `Bvckup Game Save Coverage
 
 Reads your Bvckup 2 jobs, asks Ludusavi where your installed games keep their
 saves, and reports the folders no job covers. Read-only.
@@ -66,7 +66,7 @@ function main(): void {
   const engine = locateEngine({ configDir: values.config });
   const ludusavi = values.fixture ?? resolveLudusaviBinary();
 
-  console.log(`Game save coverage running at ${app.url}`);
+  console.log(`Bvckup Game Save Coverage running at ${app.url}`);
   console.log(`Bvckup config: ${engine.dir ?? "not found"}`);
   console.log(
     ludusavi

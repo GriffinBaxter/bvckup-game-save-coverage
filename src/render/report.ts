@@ -455,14 +455,14 @@ export function renderPage(state: PageState): string {
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Game save coverage</title>
+<title>Bvckup Game Save Coverage</title>
 <style>${STYLE}</style>
 </head>
 <body>
 <div class="shell">
   <header class="top">
     <div>
-      <h1>Game save coverage</h1>
+      <h1>Bvckup Game Save Coverage</h1>
       <p class="lede">Which installed game saves your Bvckup jobs do not cover. Read-only.</p>
     </div>
     <div class="scanbar">

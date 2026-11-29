@@ -1,10 +1,12 @@
-# bvckup-game-save-coverage
+# Bvckup Game Save Coverage
 
 Reports which installed game save folders your Bvckup 2 jobs do not cover.
 
 Read-only. It reads Bvckup's job configuration and asks Ludusavi where your installed games keep their saves, then reports the difference. Nothing in either tool is changed.
 
 Not affiliated with IO Bureau or the Ludusavi project.
+
+![Bvckup Game Save Coverage report](docs/demo.png)
 
 ## Requirements
 
@@ -49,6 +51,8 @@ The drive table leads with drives that have no job at all. If a drive is offline
 
 Bvckup config is found in `%LOCALAPPDATA%\Bvckup2\engine`, then the usual machine-wide and portable locations. Override with `--config` or `BVCKUP_CONFIG`.
 
+The server has no authentication and the report includes game names and save paths. Leave the default loopback bind unless you trust every device that can reach the port.
+
 ## Demo without Ludusavi
 
 ```
@@ -69,3 +73,9 @@ npm start -- --fixture test/fixtures/demo.json --scan
 npm test
 npm run typecheck
 ```
+
+GitHub Actions runs both on Windows for pushes and pull requests.
+
+## Licence
+
+MIT. See [LICENSE](LICENSE).

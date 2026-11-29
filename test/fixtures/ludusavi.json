@@ -1,0 +1,18 @@
+{
+  "games": {
+    "Example Game": {
+      "files": {
+        "C:\\Users\\player\\Documents\\My Games\\Example Game\\Saves": { "bytes": 1024 }
+      },
+      "registry": []
+    },
+    "Sample Game": {
+      "files": [{ "path": "D:\\Games\\Sample\\save" }],
+      "registry": ["HKEY_CURRENT_USER\\Software\\SampleGame\\Save"]
+    },
+    "Registry Only": {
+      "files": {},
+      "registry": ["HKEY_CURRENT_USER\\Software\\RegistryOnly\\Save"]
+    }
+  }
+}

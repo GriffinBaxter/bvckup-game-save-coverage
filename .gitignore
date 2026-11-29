@@ -1,0 +1,13 @@
+node_modules/
+.cache/
+*.log
+
+# Design.
+.impeccable/review/
+/PRODUCT.md
+/DESIGN.md
+
+# Optional project-local Ludusavi copy.
+/ludusavi.exe
+/bin/ludusavi.exe
+/vendor/ludusavi.exe

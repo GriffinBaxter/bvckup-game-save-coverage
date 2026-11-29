@@ -1,0 +1,21 @@
+{
+  "_note": "Synthetic payload for local UI checks. Paths are generic Windows folders, not game saves. Choose folders that exist on the machine running the demo, or nothing will be listed.",
+  "games": {
+    "Example Game": {
+      "files": {
+        "C:\\Program Files": { "bytes": 2048 }
+      },
+      "registry": []
+    },
+    "Sample Game": {
+      "files": {
+        "C:\\Users\\Public\\Documents": { "bytes": 8192 }
+      },
+      "registry": []
+    },
+    "Registry Only Example": {
+      "files": {},
+      "registry": ["HKEY_CURRENT_USER\\Software\\ExampleGame\\Save"]
+    }
+  }
+}
